@@ -1,0 +1,8 @@
+{
+  "name": "Eventra— The Agent Trio AI Event Planner",
+  "description": "Multi-agent AI event planning war room powered by Gemini Structured Outputs with Mastermind, Workhorse, and Devil\u0027s Advocate silent-trap auditing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
