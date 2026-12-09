@@ -3,7 +3,7 @@
 **Eventra** is an AI-powered event planning and risk-auditing workspace built for the **PromptWars x Syntax Squad** hackathon by **Hack2skill**. Instead of relying on a single LLM response, Eventra orchestrates a self-auditing **Agent Trio** that plans, stress-tests, and reconciles event logistics before execution.
 
 ## 🚀 Live Demo
-- **Deployed App:** [Launch Eventra(https://eventra-the-agent-trio-ai-event-planner.ai.studio)]
+- **Deployed App:** [Launch Eventra](https://eventra-the-agent-trio-ai-event-planner.ai.studio)
 - **Quick Judge Access:** Click **Enter as a Guest** on the login screen for instant 1-click access.
 
 ## 🧠 How the Agent Trio Works
